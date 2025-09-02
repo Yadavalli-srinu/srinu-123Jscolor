@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.color1{
+    background-color: lightgreen;
+}
+.color2{
+    background-color: rosybrown;
+}
+.color3{
+    background-color:lightblue;
+}
+.color4{
+    background-color:lightsalmon;
+}
+.color1,.color2,.color3,.color4{
+    height: 200px;
+    width: 250px;
+}
+.bg{
+    display: flex;
+    justify-content: space-around;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+}
